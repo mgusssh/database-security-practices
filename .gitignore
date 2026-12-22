@@ -1,0 +1,22 @@
+# macOS / редакторы
+.DS_Store
+.AppleDouble
+._*
+*~
+*.swp
+*.swo
+
+# Локальные настройки и секреты
+.env
+.env.*
+!.env.example
+*.local
+*.secret
+
+# Выводы, дампы и резервные копии PostgreSQL
+*.log
+*.dump
+*.backup
+*.bak
+*.sql.gz
+*.pgpass
